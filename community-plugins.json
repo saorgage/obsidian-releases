@@ -34711,5 +34711,12 @@
     "author": "Avni Bilgin",
     "description": "Sets the left and right sidebar widths per note based on frontmatter properties or tags. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "avnibilgin/custom-sidebar-width"
+  },
+  {
+    "id": "real-chat",
+    "name": "Real Chat",
+    "author": "Chris Gage",
+    "description": "Chat sidebar for any OpenAI-compatible API (DeepSeek, OpenRouter and more). Bring your own key. Reads and edits your notes, ranked vault search, web access, image tools, and persistent memory.",
+    "repo": "saorgage/real-chat"
   }
 ]
